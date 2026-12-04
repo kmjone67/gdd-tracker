@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-11-02",
-    "location": "Princeton, TX",
-    "high_f": 84.0,
-    "low_f": 66.0,
-    "base_temp_f": 32.0,
-    "gdd_base32_f": 43.0
-  },
-  {
     "date": "2026-11-03",
     "location": "Princeton, TX",
     "high_f": 71.9,
@@ -238,5 +230,13 @@
     "low_f": 55.3,
     "base_temp_f": 32.0,
     "gdd_base32_f": 30.55
+  },
+  {
+    "date": "2026-12-03",
+    "location": "Princeton, TX",
+    "high_f": 66.8,
+    "low_f": 60.0,
+    "base_temp_f": 32.0,
+    "gdd_base32_f": 31.4
   }
 ]
